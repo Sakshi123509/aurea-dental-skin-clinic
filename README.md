@@ -116,6 +116,8 @@ Open http://localhost:5173 in your browser.
 
 • Note: Placeholder doctor credentials, illustrative before/after imagery, and sample patient reviews are used for portfolio demonstration purposes until replaced with verified, consented clinic data.
 • Licensed under the MIT License.
+```
 ├── package.json
 ├── vercel.json
 └── vite.config.ts
+```
