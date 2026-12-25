@@ -2,7 +2,7 @@
 
 A production-ready, responsive, full-stack Dental & Skin Aesthetic Clinic web application featuring a clean medical luxury design, GSAP ScrollTrigger animations, multi-step online appointment booking with double-booking protection, interactive before/after treatment comparisons, WhatsApp integration, and a role-based Admin, Doctor, and Receptionist Dashboard.
 
-🔗 **Live Demo:** [https://vercel.app](https://vercel.app)
+🔗 **Live Demo:** [https://aurea-dental-skin-clinic.vercel.app](https://aurea-dental-skin-clinic.vercel.app)
 
 ---
 
